@@ -1,9 +1,12 @@
 # Rafael Luz Araújo 👨‍💻
 
+<p> <a href="https://rafaluz-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portf%C3%B3lio-rafaluz--portfolio.vercel.app-white?style=flat&logo=vercel&logoColor=000000"/></a> </p>
+
 - 👨‍🏫 **Professor** de Informática no Instituto Federal do Piauí – Campus Picos  
 - 🎓 **Doutorando** em Ciência da Computação pela associação UFMA/UFPI  
 - 💻 **Desenvolvedor** Full Stack  
 - 📊 **Cientista de Dados** com ênfase em reconhecimento de padrões, processamento de imagens médicas e aprendizado profundo.  
+- 🌐 **Portfólio:** [rafaluz-portfolio.vercel.app](https://rafaluz-portfolio.vercel.app)  
 - 📧 rafaluzaraujo@ifpi.edu.br
 
 ---
